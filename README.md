@@ -1,7 +1,7 @@
 
 # GiYeong UM
 
-### AX Product Engineer
+### Product Engineer
 
 Apps · Web · Backend · Infrastructure · AI
 
