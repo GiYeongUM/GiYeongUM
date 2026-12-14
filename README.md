@@ -17,19 +17,19 @@ AX · AI Agent Systems · Developer Experience
 ## Experience
 
 [CUCKOO](https://www.cuckoo.co.kr) ·  2026.12 ~ Present  
-Full-stack
+Full-stack Engineering · Rental Platform Development
 
 [Getcha](https://web.getcha.kr)  ·  2026.07 ~ 2026.12  
-Full-stack · AX Product Engineering · AI Agent Systems
+Full-stack Engineering · AX Product Engineering · AI Agent Systems
 
 [Logispot](https://logi-spot.com)  ·  2024.01 ~ 2026.07  
-Cross-platform Development · Logistics DX
+Cross-platform Engineering · Logistics DX
 
 [TyrannoApartment](https://www.tyrannoapartment.com/)  ·  2022.12 ~ Present  
 Tech Lead · AX Engineering & Operations
 
 **Laon Story**  ·  2021.08 ~ 2024.01  
-Full-stack Development · Enterprise Solutions
+Full-stack Engineering · Enterprise Solutions
 
 <a href="https://apdex.ai/?utm_source=github&amp;utm_medium=profile-readme&amp;utm_campaign=founder-profile">
   <img src="assets/apdex-card-brand.svg" alt="Apdex — Build with AI. Learn from approved solutions. Visit apdex.ai." width="440" />
