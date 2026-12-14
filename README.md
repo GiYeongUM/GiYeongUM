@@ -16,7 +16,10 @@ AX · AI Agent Systems · Developer Experience
 
 ## Experience
 
-[Getcha](https://web.getcha.kr)  ·  2026.07 ~ Present  
+[CUCKOO](https://www.cuckoo.co.kr) ·  2026.12 ~ Present  
+Full-stack
+
+[Getcha](https://web.getcha.kr)  ·  2026.07 ~ 2026.12  
 Full-stack · AX Product Engineering · AI Agent Systems
 
 [Logispot](https://logi-spot.com)  ·  2024.01 ~ 2026.07  
