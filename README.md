@@ -20,7 +20,7 @@ AX · AI Agent Systems · Developer Experience
 Full-stack Engineering · Rental Platform Development
 
 [Getcha](https://web.getcha.kr)  ·  2026.07 ~ 2026.12  
-Full-stack Engineering · AX Product Engineering · AI Agent Systems
+Full-stack Engineering · AX Engineering · AI Agents
 
 [Logispot](https://logi-spot.com)  ·  2024.01 ~ 2026.07  
 Cross-platform Engineering · Logistics DX
