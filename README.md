@@ -1,15 +1,14 @@
-
 # GiYeong UM
 
-### Product Engineer
+### Commerce & Logistics Product Engineer
 
-Apps · Web · Backend · Infrastructure · AI
+Mobile · Web · Backend · TMS · WMS · AI
 
 🧭 **Now**  
-Transforming analog workflows into AI-powered products and agent systems.
+Turning complex operational workflows into scalable digital products across commerce, TMS, and WMS.
 
 🎯 **Focus**  
-AX · AI Agent Systems · Developer Experience
+Commerce Platforms · TMS / WMS / Fulfillment · AI Workflow Automation
 
 🔗 **Links**  
 [Notion Profile](https://giyeong-um.notion.site/giyeong-um/GiYeong-UM-96900dd715754b619a795d43aaa1d85b) · [LinkedIn](https://www.linkedin.com/in/giyeong-um/)
@@ -17,13 +16,13 @@ AX · AI Agent Systems · Developer Experience
 ## Experience
 
 [CUCKOO](https://www.cuckoo.co.kr) ·  2026.12 ~ Present  
-Full-stack Engineering · Rental Platform Development
+Full-stack Engineering · Cuckoo Mall Commerce & WMS
 
 [Getcha](https://web.getcha.kr)  ·  2026.07 ~ 2026.12  
 Full-stack Engineering · AX Engineering · AI Agents
 
 [Logispot](https://logi-spot.com)  ·  2024.01 ~ 2026.07  
-Cross-platform Engineering · Logistics DX
+Cross-platform Engineering · TMS & Logistics DX
 
 [TyrannoApartment](https://www.tyrannoapartment.com/)  ·  2022.12 ~ Present  
 Tech Lead · AX Engineering & Operations
